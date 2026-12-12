@@ -5,8 +5,8 @@ Please support my boundaries and pronounces
 ~ @ppawncakezz
 ~ @rahimarakha47-pixel
 +other green names!
-
-   ๑✧ ๑✧ ๑✧ ๑✧ ๑✧
+ 
+        ๑✧ ๑✧ ๑✧
   
   Im mostly only on ss2 ! or russian ss3!
 
