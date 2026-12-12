@@ -1,10 +1,10 @@
 Please support my boundaries and pronounces
 
-     Friends
 ~ @Cosmicsignals  
 ~ @AstroNoviliteSystem
 ~ @ppawncakezz
 ~ @rahimarakha47-pixel
++other green names!
 
- Tell me if I missed anyone !1!1!1
- 
+   ๑✧ ๑✧ ๑✧ ๑✧ ๑✧
+  
