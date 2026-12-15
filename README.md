@@ -1,12 +1,5 @@
 Please support my boundaries and pronounces
 
-~ @Cosmicsignals  
-~ @AstroNoviliteSystem
-~ @ppawncakezz
-~ @rahimarakha47-pixel
-~ @Someone4hi
-+other green names!
- 
         ๑✧ ๑✧ ๑✧
   
   Im mostly only on ss2 ! or russian ss3!
